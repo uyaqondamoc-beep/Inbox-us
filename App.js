@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { View, Text, TextInput, TouchableOpacity, ScrollView, StyleSheet ,Linking} from 'react-native';
+import  { View, Text, TextInput, TouchableOpacity, ScrollView, StyleSheet ,Linking} from 'react-native';
 
 const INITIAL_PROFILES = [
   { id: 1, name: 'Secret_Queen', age: 23, town: 'Umtata', bio: 'Shy but fun. Love music 🎵', color: '#FF69B4', emoji: '👑', verified: true },
@@ -152,3 +152,4 @@ const styles = StyleSheet.create({
   chatInput: { flex: 1, backgroundColor: '#f1f1f1', padding: 12, borderRadius: 20 },
   sendBtn: { backgroundColor: '#FF2E7E', padding: 12, paddingHorizontal: 18, borderRadius: 20 },
 });
+
